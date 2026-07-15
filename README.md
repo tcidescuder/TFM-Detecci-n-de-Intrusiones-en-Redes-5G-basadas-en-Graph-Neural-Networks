@@ -54,7 +54,7 @@ el grafo que ve el encoder (solo aristas de train) y el grafo completo usado por
 El dataset utilizado es **5G-NIDD** (5G Network Intrusion Detection Dataset). Los ficheros de
 `Datasets/` (`Combined.csv` e `IP/`) pesan varios cientos de MB y **no se versionan en git**
 (ver `.gitignore`); deben colocarse manualmente en `Datasets/` respetando la estructura indicada
-arriba antes de ejecutar los notebooks.
+arriba antes de ejecutar los notebooks. Los datos pueden obtenerse de este enlace : https://etsin.fairdata.fi/dataset/9d13ef28-2ca7-44b0-9950-225359afac65
 
 ## Entorno y dependencias
 
