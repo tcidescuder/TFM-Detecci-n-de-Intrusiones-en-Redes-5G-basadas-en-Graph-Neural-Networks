@@ -3,7 +3,7 @@
 Trabajo de Fin de Master centrado en la deteccion y clasificacion de ataques de red sobre el
 dataset **5G-NIDD**, modelando el trafico como distintos tipos de grafos (conexiones IP,
 perfiles de comportamiento agregados) y clasificando cada flujo/arista mediante arquitecturas
-basadas en **Graph Neural Networks** (GCN, GATv2, GATConv).
+basadas en **Graph Neural Networks** (GATv2, GATConv).
 
 ## Estructura del repositorio
 
