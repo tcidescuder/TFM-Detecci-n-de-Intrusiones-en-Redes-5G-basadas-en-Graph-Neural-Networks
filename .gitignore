@@ -1,0 +1,30 @@
+# Entornos virtuales
+venv_new/
+venv/
+.venv/
+env/
+
+# Datos crudos (pesan varios cientos de MB, no se versionan)
+Datasets/Combined.csv
+Datasets/IP/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Editores / IDEs
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables de entorno / secretos
+.env
+
